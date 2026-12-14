@@ -1,0 +1,9 @@
+.board, .pdf { display: grid; min-height: 100%; place-items: center; padding: 32px 24px 100px; }
+.board { background-color: var(--board); background-image: radial-gradient(var(--dots) 1px, transparent 1px); background-size: 20px 20px; }
+.pdf { background: var(--reader); }
+.message { width: min(100%, 336px); display: grid; justify-items: center; align-content: center; gap: 13px; padding: 30px 20px; text-align: center; border: 1px solid var(--border); background: var(--surface); border-radius: 20px; box-shadow: var(--small-shadow); }
+.pdf .message { width: 290px; min-height: 318px; gap: 17px; border-radius: 12px; }
+.icon { display: grid; place-items: center; width: 52px; height: 52px; background: var(--accent-soft); color: var(--accent-text); border-radius: 14px; }
+.icon svg { width: 23px; height: 23px; stroke-width: 1.65; }
+.message h1 { margin: 0; font-size: 23px; font-weight: 660; letter-spacing: -.04em; }
+.message p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.6; }

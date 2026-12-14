@@ -1,0 +1,8 @@
+.anchor { position: fixed; z-index: 4; left: 24px; bottom: 22px; }
+.menu { display: flex; overflow: hidden; align-items: center; min-height: 49px; padding: 4px; background: var(--surface); border: 1px solid var(--border); box-shadow: var(--menu-shadow); }
+.menu button { border: 0; display: grid; place-items: center; width: 39px; height: 39px; border-radius: 50%; background: transparent; }
+.menu button:focus-visible { outline-offset: -3px; }
+.menu button:hover { background: var(--hover); }
+.menu button[aria-expanded='true'], .menu button[aria-current='page'] { color: var(--accent-text); background: var(--accent-soft); }
+.items { display: flex; padding-left: 4px; align-items: center; gap: 4px; }
+.items button[aria-disabled='true'] { cursor: default; color: var(--muted); }

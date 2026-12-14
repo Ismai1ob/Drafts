@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.pdf binary
+*.png binary
+*.wasm binary
+*.bcmap binary
+*.ico binary
+*.pfb binary
+*.ttf binary
+*.icc binary

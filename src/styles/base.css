@@ -1,0 +1,71 @@
+:root {
+  color-scheme: light dark;
+  font-family: 'Inter Variable', 'Segoe UI', sans-serif;
+  font-optical-sizing: auto;
+  color: var(--ink);
+  background: var(--background);
+  --background: #fafaf8;
+  --surface: #fff;
+  --border: #e6e6e1;
+  --ink: #17181c;
+  --muted: #595d68;
+  --accent: #2563eb;
+  --accent-text: #204eb3;
+  --accent-hover: #1b52ce;
+  --accent-soft: #edf3ff;
+  --accent-line: #d8e3fb;
+  --hover: #f2f3f5;
+  --board: #fdfdfa;
+  --dots: #d7dae4;
+  --reader: #f0f1f5;
+  --radius: 16px;
+  --small-shadow: 0 2px 5px #17181c08, 0 7px 20px #17181c07;
+  --menu-shadow: 0 8px 28px #17181c20;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #181a21;
+    --surface: #22252e;
+    --border: #353945;
+    --ink: #f3f5ff;
+    --muted: #aeb5c8;
+    --accent: #2563eb;
+    --accent-text: #afc7ff;
+    --accent-hover: #1b52ce;
+    --accent-soft: #202f51;
+    --accent-line: #334878;
+    --hover: #2b303d;
+    --board: #1c1f28;
+    --dots: #3b4253;
+    --reader: #161922;
+    --small-shadow: 0 3px 15px #08091233;
+    --menu-shadow: 0 8px 28px #08091280;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+button, input, select { font: inherit; }
+button { color: inherit; }
+button:enabled { cursor: pointer; }
+button:focus-visible, a:focus-visible, select:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+button, a { -webkit-app-region: no-drag; }
+main:focus { outline: none; }
+::selection { color: var(--ink); background: var(--accent-soft); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; }
+}
+
+
+:root[data-motion=reduced] *, :root[data-motion=reduced] *::before, :root[data-motion=reduced] *::after {
+  animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important;
+}
+.pdf-cover{display:grid;place-items:center;width:100%;height:132px;overflow:hidden;background:var(--reader);padding:14px;border-bottom:1px solid var(--border)}
+.pdf-cover img{display:block;min-width:0;min-height:0;max-width:100%;max-height:100%;box-shadow:0 3px 10px #11132621}
+.pdf-cover svg{width:32px;height:32px;color:var(--muted)}
